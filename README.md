@@ -74,7 +74,7 @@ This proves that even if the database file (`devchat.db`) is stolen, the attacke
 ## 👤 Author
 
 **Jann Elijah Limpiado**
-*   *Senior Python Developer Portfolio*
+*   *IT Student*
 
 ---
 
